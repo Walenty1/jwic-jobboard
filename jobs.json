@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "offres": [
   {
    "hopital": "CHU HELORA",
@@ -183,15 +183,15 @@
   },
   {
    "hopital": "Hôpitaux Iris Sud",
-   "site_ville": "Bruxelles",
+   "site_ville": "Bruxelles (un ou plusieurs des 4 sites : Anderlecht, Forest, Ixelles, Etterbeek)",
    "region": "bruxelles",
    "titre": "Cardiologues",
-   "sous_specialite": "générale",
-   "temps": "non précisé",
-   "url": "https://be.jooble.org/vacatures-cardiologue",
-   "date_publication": "2026-10-16",
+   "sous_specialite": "générale (atouts : imagerie multimodale, rythmologie, cardiologie invasive, insuffisance cardiaque, cardiologie du sportif)",
+   "temps": "temps plein (8/10e ou plus, à discuter ; indépendant)",
+   "url": "https://emploi.guidesocial.be/fr-BE/offre-emploi/cardiologues-bruxelles__94424",
+   "date_publication": "2025-11-26",
    "langue": "fr",
-   "fiabilite": "a_confirmer"
+   "fiabilite": "verifiee"
   },
   {
    "hopital": "Groupe hospitalier privé non nommé (annonce de recruteur PhD-Jobs.NET)",
@@ -263,19 +263,31 @@
    "url": "https://azdiest.careersite.be/nl/vacature/309/cardioloog",
    "date_publication": "2026-08-20",
    "langue": "nl",
-   "fiabilite": "a_confirmer"
+   "fiabilite": "verifiee"
   },
   {
-   "hopital": "Heilig Hartziekenhuis Mol",
+   "hopital": "AZ Mol (Heilig Hartziekenhuis Mol)",
    "site_ville": "Mol",
    "region": "flandre",
    "titre": "Cardioloog",
-   "sous_specialite": "générale",
-   "temps": "non précisé",
-   "url": "https://www.vdab.be/vindeenjob/vacatures/74704026/cardioloog",
+   "sous_specialite": "générale (expertise pacemaker un atout)",
+   "temps": "temps plein ou temps partiel (négociable, durée indéterminée)",
+   "url": "https://www.azmol.be/vacatures/cardioloog/",
    "date_publication": "2026-09-28",
    "langue": "nl",
    "fiabilite": "verifiee"
+  },
+  {
+   "hopital": "AZ Klina",
+   "site_ville": "Brasschaat",
+   "region": "flandre",
+   "titre": "Cardioloog met bijkomende bekwaming hartfalen en cardiale revalidatie",
+   "sous_specialite": "insuffisance cardiaque et revalidation cardiaque",
+   "temps": "non précisé",
+   "url": "https://www.zorgjobs.be/vacature/cardioloog-met-bijkomende-bekwaming-hartfalen-en-cardiale-revalidatie-az-klina-brasschaat-436274",
+   "date_publication": null,
+   "langue": "nl",
+   "fiabilite": "a_confirmer"
   },
   {
    "hopital": "ZAS (Ziekenhuis aan de Stroom), ZAS Hartcentrum",
