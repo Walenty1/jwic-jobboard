@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-07",
  "offres": [
   {
    "hopital": "CHU HELORA",
@@ -50,18 +50,6 @@
    "fiabilite": "verifiee"
   },
   {
-   "hopital": "CHR Sambre et Meuse (CHRSM)",
-   "site_ville": "Namur (site Meuse, poste sur les deux sites)",
-   "region": "wallonie",
-   "titre": "Médecin spécialiste en cardiologie",
-   "sous_specialite": "interventionnelle (expérience confirmée demandée)",
-   "temps": "temps plein ou temps partiel",
-   "url": "https://app.skeeled.com/offer/c/6a295218ea2bb8bea40c575f?show_description=true&language=fr",
-   "date_publication": null,
-   "langue": "fr",
-   "fiabilite": "verifiee"
-  },
-  {
    "hopital": "CHU UCL Namur",
    "site_ville": "Dinant et Namur (site Sainte-Elisabeth, services de cardiologie communs)",
    "region": "wallonie",
@@ -71,7 +59,7 @@
    "url": "https://jobijoba.be/annonce/67/d040ab1e73c54cec8ff269bc075c8157",
    "date_publication": null,
    "langue": "fr",
-   "fiabilite": "verifiee"
+   "fiabilite": "a_confirmer"
   },
   {
    "hopital": "Vivalia",
@@ -119,7 +107,7 @@
    "url": "https://jobs.escardio.org/cardiologist-non-interventional-belgium-8c6c7894a266",
    "date_publication": null,
    "langue": "en",
-   "fiabilite": "verifiee"
+   "fiabilite": "a_confirmer"
   },
   {
    "hopital": "Hôpital non nommé, région de Liège (annonce via recruteur BEST MED CAREER)",
@@ -156,18 +144,6 @@
    "date_publication": "2026-09-14",
    "langue": "fr",
    "fiabilite": "verifiee"
-  },
-  {
-   "hopital": "CHIREC",
-   "site_ville": "Bruxelles (site non précisé)",
-   "region": "bruxelles",
-   "titre": "Cardiologue : imagerie cardiaque, échocardiographie et urgences",
-   "sous_specialite": "imagerie",
-   "temps": "non précisé",
-   "url": "https://www.jobijoba.be/annonce/67/3d65c1b95c8cf477d1598426af72b664",
-   "date_publication": "2026-10-22",
-   "langue": "fr",
-   "fiabilite": "a_confirmer"
   },
   {
    "hopital": "CHIREC (Hôpital Delta)",
@@ -239,7 +215,19 @@
    "url": "https://jobs.smartrecruiters.com/CliniqueSaint-Jean/744000148941969-nous-recherchons-un-cardiologue-m-f-x-",
    "date_publication": null,
    "langue": "fr",
-   "fiabilite": "a_confirmer"
+   "fiabilite": "verifiee"
+  },
+  {
+   "hopital": "CHU Brugmann",
+   "site_ville": "Bruxelles (Laeken, sites Horta et Brien)",
+   "region": "bruxelles",
+   "titre": "Médecin Spécialiste en Cardiologie",
+   "sous_specialite": "non invasive (consultations et examens techniques : cycloergométrie, échographie transthoracique et transœsophagienne, Holter)",
+   "temps": "non précisé",
+   "url": "https://freehire.me/jobs/medecin-specialiste-en-cardiologie-chu-brugmann-jrznxh2u",
+   "date_publication": "2026-11-16",
+   "langue": "fr",
+   "fiabilite": "verifiee"
   },
   {
    "hopital": "AZ Sint-Maria",
@@ -275,7 +263,7 @@
    "url": "https://azdiest.careersite.be/nl/vacature/309/cardioloog",
    "date_publication": "2026-08-20",
    "langue": "nl",
-   "fiabilite": "verifiee"
+   "fiabilite": "a_confirmer"
   },
   {
    "hopital": "AZ Mol (Heilig Hartziekenhuis Mol)",
@@ -326,6 +314,18 @@
    "fiabilite": "verifiee"
   },
   {
+   "hopital": "ZAS (Ziekenhuis aan de Stroom), ZAS Hartcentrum",
+   "site_ville": "Antwerpen",
+   "region": "flandre",
+   "titre": "Toekomstige arts-specialist in de interventionele cardiologie, start 2027",
+   "sous_specialite": "interventionnelle (interventions coronaires et structurelles)",
+   "temps": "temps plein (indépendant)",
+   "url": "https://www.zas.be/jobs/toekomstige-arts-specialist-de-interventionele-cardiologie-start-2027-zas-hartcentrum-392289",
+   "date_publication": null,
+   "langue": "nl",
+   "fiabilite": "verifiee"
+  },
+  {
    "hopital": "ZOL (Ziekenhuis Oost-Limburg), site ZOL Maas en Kempen",
    "site_ville": "Maaseik",
    "region": "flandre",
@@ -369,6 +369,18 @@
    "sous_specialite": "non précisée",
    "temps": "temps plein",
    "url": "https://be.indeed.com/cmp/Az-Delta/jobs",
+   "date_publication": null,
+   "langue": "nl",
+   "fiabilite": "a_confirmer"
+  },
+  {
+   "hopital": "AZORG (Hartcentrum Aalst)",
+   "site_ville": "Geraardsbergen",
+   "region": "flandre",
+   "titre": "Cardioloog / Hartcentrum Aalst : AZORG campus Geraardsbergen",
+   "sous_specialite": "générale (intérêt pour la revalidation cardiaque, l'imagerie cardiaque et l'insuffisance cardiaque)",
+   "temps": "temps plein (indépendant)",
+   "url": "https://azorg.cvw.io/?channel=own_website&job=391460&lang=nl-BE&q=Cardioloog-Hartcentrum-Aalst-AZORG-campus-Geraardsbergen",
    "date_publication": null,
    "langue": "nl",
    "fiabilite": "a_confirmer"
